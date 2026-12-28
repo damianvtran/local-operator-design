@@ -1,5 +1,7 @@
 # Local Operator design kit
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A portable distillation of the Local Operator visual and verbal system: colour,
 type, space, components, motion and voice, written so that a team on a
 **different stack, in a different repository, with none of this repo's context**
@@ -56,10 +58,14 @@ the version inherited from the site, and this repository materialises **1.2.0**
 **1.3.0** re-extracts the app family after the desktop app's darker-grounds pass
 (its dark band moved from L\* 12–22 to 9–15 on 2026-11-03, so
 `localOperatorDark`'s grounds and washes moved), and records the four dark
-washes that parted from the site as the `dark-ground-ramp` divergence. Each tag
-is cut after an independent review round; until it exists, consumers pin a
-commit. Consumers track **tags**; a pin bump (tag or commit) is a deliberate
-change in the consumer, with its reason recorded — never a floating fetch.
+washes that parted from the site as the `dark-ground-ramp` divergence. **1.4.0**
+changes no token value: the kit is now source-available under the MIT + No
+Capture License 1.1 (MITNC-1.1) in [`LICENSE`](./LICENSE) instead of the MIT
+License, and [`digests.json`](./digests.json) is regenerated so a consumer's
+lock pins the relicensed bytes. Each tag is cut after an independent review
+round; until it exists, consumers pin a commit. Consumers track **tags**; a pin
+bump (tag or commit) is a deliberate change in the consumer, with its reason
+recorded — never a floating fetch.
 
 ### Consuming this kit: pin and lock
 
@@ -72,8 +78,8 @@ lock's shape, as consumers write it:
 ```json
 {
   "kit": "damianvtran/local-operator-design",
-  "version": "1.3.0",
-  "ref": "v1.3.0",
+  "version": "1.4.0",
+  "ref": "v1.4.0",
   "files": { "tokens.json": "<sha256>", "app-family.json": "<sha256>" }
 }
 ```
@@ -366,3 +372,15 @@ never a token**, and a handful of values are prose rather than data —
 `radius.$cap`/`$round`. Nothing generated should depend on those.
 [`contrast-contract.mjs`](./contrast-contract.mjs) is a second working consumer of
 the same shape if you would rather read code than a spec.
+
+---
+
+## License
+
+Source-available under the **MIT + No Capture License 1.1 (MITNC-1.1)**, SPDX
+`LicenseRef-MITNC-1.1` — not OSI open source. [`LICENSE`](./LICENSE) is the full
+text: every copy keeps the notice, the license and the SPDX identifier, and its
+No Capture Exclusion reserves rights against Excluded Parties and the crawlers,
+pipelines, harnesses and models they run. The three font families in
+[`typography.md`](./typography.md) are third-party works under the SIL Open Font
+License 1.1 and are not covered by the kit's own license.
